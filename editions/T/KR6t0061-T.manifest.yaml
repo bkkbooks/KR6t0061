@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0061/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0061/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0061_001-T.yaml, hash: 'sha256:bf0f2a62ece9daec03604a8d67503691f0e738021b2155265c977ff5cc75151e'}
+  - {seq: 2, filename: KR6t0061_002-T.yaml, hash: 'sha256:8962e80f9d69e0e7237be1b539316bbede2511d37c78afd7172806e36eaa4220'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0061_001-T.markers.yaml, hash: 'sha256:614c74b4e609b070bb256329c03d57a0da5a44172e800d088472b41bc7a6fd4e'}
+  - {seq: 2, role: markers, filename: assets/KR6t0061_002-T.markers.yaml, hash: 'sha256:1a58ff49d1ad2a0dca85ca9d834a2909c0c0098b674399920ca741f9822ac47e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1488
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6005
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0061_T_002-0249a03.h.2
+    span:
+    - body
+    - 0
+    - 6005
+  label: 長講法華經後分略願文卷下
+  type: section
+  level: 2
+metadata:
+  title: 法華長講會式
+  identifiers:
+    krp: KR6t0061
+    canon: T
+    vol: '74'
+    'no': '2363'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0061.xml
+  edition:
+    short: T
+hash: sha256:32b42fd56a62196ceb1cfce24184b0dd9701799af637c2fb44c3b322ccef7693
